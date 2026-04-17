@@ -1,0 +1,7 @@
+[
+	{
+		"filename": "policy-tests/ac-12-bad-config.yaml",
+		"namespace": "main",
+		"successes": 5
+	}
+]

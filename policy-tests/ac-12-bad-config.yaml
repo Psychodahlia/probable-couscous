@@ -9,7 +9,7 @@ application:
     level: info
     redact_fields: [password, token]
   settings:
-    session_timeout: "never"    # never is not valid
+    session_timeout: 900        # max 15 minutes (AC-12 compliant)
     idle_lock_enabled: false    # idle lock is NOT a substitute for termination
     max_concurrent_sessions: 5
     cookie_secure: true
